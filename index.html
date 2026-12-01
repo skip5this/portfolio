@@ -302,6 +302,24 @@ nav.is-hidden { transform: translateY(calc(-100% - 1px)); }
   font-family: var(--serif); font-size: clamp(24px, 3vw, 34px); font-weight: 400;
 }
 
+/* TESTIMONIAL */
+.testimonial { padding-top: 24px; padding-bottom: 24px; }
+.testimonial-inner {
+  display: grid; grid-template-columns: 220px 1fr; gap: 48px; align-items: start;
+  margin: 0; padding: 40px 0; border-top: 1px solid var(--faint); border-bottom: 1px solid var(--faint);
+}
+.testimonial-inner .section-label { padding-top: 10px; }
+.testimonial-quote {
+  font-family: var(--serif); font-size: clamp(22px, 2.3vw, 30px); line-height: 1.28;
+  color: var(--ink); max-width: 760px; margin: 0 0 16px;
+}
+.testimonial-cite { font-size: 14px; color: var(--mid); }
+.testimonial-cite strong { color: var(--ink); font-weight: 600; }
+@media (max-width: 768px) {
+  .testimonial-inner { grid-template-columns: 1fr; gap: 16px; padding: 32px 0; }
+  .testimonial-inner .section-label { padding-top: 0; }
+}
+
 /* CASE STUDIES */
 .case-list { display: flex; flex-direction: column; gap: var(--rhythm-company); }
 .case-item { display: grid; grid-template-columns: 220px 1fr; gap: 48px; align-items: start; }
@@ -958,6 +976,19 @@ footer span:last-child {
     </div>
   </div>
 </header>
+
+<!-- TESTIMONIAL -->
+<section class="testimonial reveal" aria-label="Testimonial">
+  <div class="section-wrap">
+    <figure class="testimonial-inner">
+      <span class="section-label">What people say</span>
+      <div>
+        <blockquote class="testimonial-quote">&ldquo;Any company would be lucky to work with Scott. &hellip; What sets him apart is his innate ability to lead projects from inception to completion through great collaboration and effective project management.&rdquo;</blockquote>
+        <figcaption class="testimonial-cite"><strong>Manuela Rios</strong> &middot; President, Strike</figcaption>
+      </div>
+    </figure>
+  </div>
+</section>
 
 <!-- SELECTED WORK -->
 <section id="work" class="section-pad">
